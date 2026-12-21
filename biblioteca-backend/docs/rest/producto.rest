@@ -1,0 +1,85 @@
+@token = COPIAR_TOKEN_AQUI
+
+### Listar productos (protegido con JWT)
+GET http://localhost:3000/producto
+Authorization: Bearer {{token}}
+
+### Busqueda por nombre general (protegido con JWT)
+GET http://localhost:3000/producto/back
+Authorization: Bearer {{token}}
+
+### Crear producto (invalido - prueba validacion)
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+  "nombre": "teclado"
+}
+
+### Crear producto (valido)
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+  "nombre": "Impresora Laser",
+  "precio": "500.95",
+  "stock": 12,
+  "categoriaId": 1
+}
+
+### Crear producto adicional
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+  "nombre": "IMonitor",
+  "precio": "570.95",
+  "stock": 13,
+  "categoriaId": 1
+}
+
+### Crear producto adicional 2
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+  "nombre": "Teclado Gammer",
+  "precio": "160.00",
+  "stock": 13,
+  "categoriaId": 1
+}
+
+### Crear producto adicional 3
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+  "nombre": "Procesador i7",
+  "precio": "160.00",
+  "stock": 13,
+  "categoriaId": 1
+}
+
+### Busqueda por nombre general
+GET http://localhost:3000/producto/back
+
+### Busqueda por nombre con filtro q (ejemplo q=L)
+GET http://localhost:3000/producto/back?q=L
+
+### Busqueda por nombre con filtro q (ejemplo q=IM)
+GET http://localhost:3000/producto/back?q=IM
+
+### Ordenar por precio ascendente
+GET http://localhost:3000/producto/back?sort=asc
+
+### Ordenar por precio descendente
+GET http://localhost:3000/producto/back?sort=desc
+
+### Paginacion (pagina 3)
+GET http://localhost:3000/producto/back?page=3
+
+### Paginacion con filtro q (pagina 1, q=mm)
+GET http://localhost:3000/producto/back?page=1&q=mm
+
+### Paginacion con filtro q y orden asc
+GET http://localhost:3000/producto/back?page=1&q=mm&sort=asc

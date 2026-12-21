@@ -1,0 +1,22 @@
+### Registro de usuario
+POST http://127.0.0.1:3000/auth/register
+Content-Type: application/json
+
+{
+  "name": "prueba",
+  "email": "rp@hm.com",
+  "password": "123456"
+}
+
+### Login con datos reales de BDD
+POST http://127.0.0.1:3000/auth/login
+Content-Type: application/json
+
+{
+  "email": "rp@hm.com",
+  "password": "123456"
+}
+
+### Obtener usuarios (Protegido con JWT Bearer)
+GET http://127.0.0.1:3000/users
+Authorization: Bearer <COPIAR_TOKEN_AQUI>
