@@ -1,0 +1,12 @@
+{
+  "name": "bases",
+  "version": "1.0.0",
+  "description": "Entendiendo NodeJS",
+  "license": "ISC",
+  "author": "Leonardo Atiencia",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
